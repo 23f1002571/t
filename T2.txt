@@ -1,0 +1,52 @@
+Create a single 16:9 widescreen executive summary slide (1280x720) in a clean, modern consulting style (white background, crisp sans-serif typography like Inter/Calibri/Segoe UI, generous padding, subtle rounded cards, dark navy/slate accents).
+
+### Overall Layout Structure
+1. **Top Header Bar** (full width, clean bottom hairline divider):
+   - **Left side:**
+     - Eyebrow (small, uppercase, teal/blue accent, bold): `YEAR-END SUMMARY • MODELS & AI • REGULATORY RISK & FORENSICS`
+     - Main Title (large, bold, dark charcoal/navy): `VaR Engine Upgrade & Multi-Client Delivery`
+   - **Right side** (right-aligned, compact):
+     - Line 1 (bold, dark navy): `PMI & Mondelēz`
+     - Line 2 (muted gray, smaller): `Joined Sep 7, 2026  |  59% Utilization`
+
+2. **Main Content Area: Balanced 2×2 Grid** (4 equal-sized rounded-corner cards with subtle soft-tinted backgrounds, light borders, clean icons next to colored bold section titles, and crisp dark-gray bullet text with bold lead-ins):
+
+   - **Top-Left Card** (soft teal/mint tint, teal header + square-root / math icon):
+     - Title: `Mathematical & Pricing`
+     - Bullets:
+       - **Unprompted Initiative:** Built Asian, barrier & digital pricers on my own without being asked, alongside the harder Barone-Adesi-Whaley (BAW) American pricer.
+       - **Trial & Error Testing:** Experimented across multiple pricing algorithms for each payoff type; unit-tested both internal self-feed and external test cases.
+       - **QuantLib Benchmarks:** Iteratively benchmarked against QuantLib algorithms for max/min/avg error & runtime; kept only best performers & auto-saved benchmark logs.
+
+   - **Top-Right Card** (soft blue tint, blue header + code `</>` icon):
+     - Title: `Technical & Tooling`
+     - Bullets:
+       - **Full Tool Audit & Fixes:** Audited the entire existing tool for bugs & potential risks; rebuilt lookup tables, added project logs, `requirements.txt` & integrated oil prices.
+       - **Compare & Git:** Built up to 4-report side-by-side comparison feature; pushed all updates to company Git prior to the department all-hands demo.
+       - **Major UI/UX Overhaul:** Reworked most of the UI with dynamic graphs, motion & animations—used directly in the department all-hands demonstration.
+
+   - **Bottom-Left Card** (soft amber/cream tint, amber header + people/group icon):
+     - Title: `Communication & Leadership`
+     - Bullets:
+       - **Executive Decks:** Created all internal and client-facing PPTs to clearly communicate VaR findings, model changes, and business impact.
+       - **Documentation:** Authored comprehensive American pricer documentation and updated the README to cover all new tool updates and features.
+       - **Team Alignment:** Collaborated across workstreams and led brainstorming sessions to align on sign conventions, units & currency standards.
+
+   - **Bottom-Right Card** (soft slate/gray-lavender tint, slate header + table/grid icon):
+     - Title: `Standardization & Impact`
+     - Bullets:
+       - **Rebuilt From Scratch:** Standardized broken quarterly Excel templates into dynamic unit- and currency-aware formulas & automated portfolio extraction.
+       - **Portfolio & FX/IR Analysis:** Mapped commodity % weights to assess ticker updates; quantified how FX & IR inclusion impacts VaR differently across clients.
+       - **Self-Initiated VaR Deep Dive:** Proactively investigated VaR spikes and quantified % variance drivers on my own before being asked, resolving legacy discrepancies.
+
+3. **Bottom Footer Bar** (full width, rounded dark navy/slate banner `#0F172A` with white/light-gray crisp text, neatly anchored inside the bottom margin):
+   - **Left/Main Text:** `Additional Impact:  PMI & Mondelēz delivery  •  Updated tool to add & check new Refinitiv ticker availability (expiries unavailable)`
+   - **Right/Highlighted Badge or End Text:** `Recognized by Team Lead for extra effort, going the extra mile & willingness to stretch`
+
+4. **Slim Closing Line Below Footer** (centered, small muted slate text, subtle italic):
+   - `Built alongside & supported by Prashant, Rohan, Snehil, Somyajit, Veena & Vinayak—grateful for the collaboration across every milestone.`
+
+### Visual & Formatting Rules
+- Strictly 1 slide (no overflow, no overlapping boxes, no duplicate sections).
+- Ensure all 4 cards have equal width and equal height with consistent internal padding.
+- Use strong contrast, concise readable bullets, and bold only on the short lead-in phrases.
